@@ -169,10 +169,10 @@ def gradient_background(cv):
 
 def paw_print(cv, cx, cy, scale, color, alpha):
     """One little paw print: a pad plus three toe beans."""
-    cv.ellipse(cx, cy + 12 * scale, int(20 * scale), int(15 * scale),
-               color, alpha)
+    cv.ellipse(int(cx), int(cy + 12 * scale), int(20 * scale),
+               int(15 * scale), color, alpha)
     for dx, dy in ((-24, -12), (0, -20), (24, -12)):
-        cv.ellipse(cx + int(dx * scale), cy + int(dy * scale),
+        cv.ellipse(int(cx + dx * scale), int(cy + dy * scale),
                    int(9 * scale), int(12 * scale), color, alpha)
 
 
